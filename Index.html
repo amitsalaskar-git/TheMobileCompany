@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NovaMobile | Smart Devices</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: #000;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #111, #333);
+    color: white;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* SECTION */
+section {
+    padding: 60px 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* PRODUCTS */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 6px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.price {
+    color: #e63946;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.about img {
+    max-width: 400px;
+    width: 100%;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    color: #aaa;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">NovaMobile</div>
+    <nav>
+        Products
+        About
+        Contact
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Innovation in Every Touch</h1>
+    <p>Premium smartphones designed for performance, style, and reliability.</p>
+</div>
+
+<!-- PRODUCTS -->
+<section id="products">
+    <h2>Our Smartphones</h2>
+
+    <div class="products">
+        <div class="card">
+            https://via.placeholder.com/300x220
+            <h3>Nova X1</h3>
+            <p>6.5” AMOLED • 5G • 5000mAh</p>
+            <div class="price">$499</div>
+        </div>
+
+        <div class="card">
+            https://via.placeholder.com/300x220
+            <h3>Nova Pro Max</h3>
+            <p>6.8” OLED • 108MP Camera</p>
+            <div class="price">$699</div>
+        </div>
+
+        <div class="card">
+            https://via.placeholder.com/300x220
+            <h3>Nova Lite</h3>
+            <p>Affordable • Long Battery</p>
+            <div class="price">$299</div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About NovaMobile</h2>
+    <div class="about">
+        https://via.placeholder.com/400x250
+        <p>
+            NovaMobile is a global mobile technology company delivering
+            cutting‑edge smartphones with modern design and powerful performance.
+            Our mission is to make innovation accessible to everyone.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 NovaMobile Technologies | All Rights Reserved
+</footer>
+
+</body>
+</html>
